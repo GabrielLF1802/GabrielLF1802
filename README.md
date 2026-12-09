@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=170&section=header&text=Gabriel%20Louren%C3%A7o%20Faria&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Gabriel Lourenço">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=170&section=header&text=Gabriel%20Louren%C3%A7o%&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Gabriel Lourenço">
 </p>
 
 <p align="center">
